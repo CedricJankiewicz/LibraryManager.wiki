@@ -29,7 +29,7 @@ Les méthodes permettent d’ajouter, modifier, supprimer ou lire des données d
 [[https://github.com/CedricJankiewicz/LibraryManager.git/main/Rendu/img.png|alt=octocat]]
 ![img_1.png](img_1.png)
 
-![alt octocat](https://github.com/CedricJankiewicz/LibraryManager.git/main/Rendu/img.png)
+![alt octocat](https://github.com/CedricJankiewicz/LibraryManager/blob/main/Rendu/img_1.png)
 
 #Semaine 2
 ## Maquette interface
