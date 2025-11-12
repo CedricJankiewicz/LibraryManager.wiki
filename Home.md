@@ -26,11 +26,16 @@ Les méthodes permettent d’ajouter, modifier, supprimer ou lire des données d
 - Fermer la connexion avant de quitter le programme
 
 ### MCD / MLD V1.0
-![alt MCDV1](https://github.com/CedricJankiewicz/LibraryManager/blob/main/Rendu/img.png)
+![alt MCDV1](https://github.com/CedricJankiewicz/LibraryManager/blob/main/Rendu/mcd_V_1.0.png)
 
-![alt MLDV1](https://github.com/CedricJankiewicz/LibraryManager/blob/main/Rendu/img_1.png)
+![alt MLDV1](https://github.com/CedricJankiewicz/LibraryManager/blob/main/Rendu/mld_V_1.0.png)
 
-#Semaine 2
-## Maquette interface
+# Semaine 2
+## Maquette de l'interface
+![alt Maquette interface](https://github.com/CedricJankiewicz/LibraryManager/blob/main/Rendu/MaquetteInterface.png)
 ## MCD / MLD V2.0
+### Modif
+![alt Maquette interface](https://github.com/CedricJankiewicz/LibraryManager/blob/main/Rendu/mcd_library_V2.0.png)
+![alt Maquette interface](https://github.com/CedricJankiewicz/LibraryManager/blob/main/Rendu/mld_library_V2.0.png)
 ## Schéma de classe
+![alt Maquette interface](https://github.com/CedricJankiewicz/LibraryManager/blob/main/Rendu/SchemaClasse.png)
