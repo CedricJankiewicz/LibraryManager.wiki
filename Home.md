@@ -32,15 +32,24 @@ Les méthodes permettent d’ajouter, modifier, supprimer ou lire des données d
 
 # Semaine 2
 ## Maquette de l'interface
-![alt Maquette interface](https://github.com/CedricJankiewicz/LibraryManager/blob/main/Rendu/MaquetteInterface.png)
+![alt Maquette interface](https://github.com/CedricJankiewicz/LibraryManager/blob/main/Rendu/MaquetteInterfaceV1.0.png)
 ## MCD / MLD V2.0
 ### Modif
-Les auteurs n'ont pas besoin d'avoir une adresse e-mail.
-Ajout de la couverture(img) pour qu l'on puisse l'afficher dans l'app.
-Ajout de la date de naissance pour que l'on puisse svaoir si l'utilisateur peut lire certains livres ainsi que un statut pour ca.
-Ajout d'un booléan si le livre est diponible.
-Suppression de la classe intérmédiaire
+- Les auteurs n'ont pas besoin d'avoir une adresse e-mail.
+- Ajout de la couverture(img) pour qu l'on puisse l'afficher dans l'app.
+- Ajout de la date de naissance pour que l'on puisse svaoir si l'utilisateur peut lire certains livres ainsi que un statut pour ca.
+- Ajout d'un booléan si le livre est diponible.
+- Suppression de la classe intérmédiaire
 ![alt Maquette interface](https://github.com/CedricJankiewicz/LibraryManager/blob/main/Rendu/mcd_library_V2.0.png)
 ![alt Maquette interface](https://github.com/CedricJankiewicz/LibraryManager/blob/main/Rendu/mld_library_V2.0.png)
 ## Schéma de classe
 ![alt Maquette interface](https://github.com/CedricJankiewicz/LibraryManager/blob/main/Rendu/SchemaClasse.png)
+
+# Semaine 3
+## Maquette V2.0
+### Modif
+#### ajout
+- page pour gérer les livres (Ajouter, Modifier, Supprimer) + fenêtre
+- fenêtre de connexion pour les employers
+
+![alt Maquette interface](https://github.com/CedricJankiewicz/LibraryManager/blob/main/Rendu/MaquetteInterfaceV2.0.png)
