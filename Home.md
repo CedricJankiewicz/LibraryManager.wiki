@@ -53,3 +53,15 @@ Les méthodes permettent d’ajouter, modifier, supprimer ou lire des données d
 - fenêtre de connexion pour les employers
 
 ![alt Maquette interface](https://github.com/CedricJankiewicz/LibraryManager/blob/main/Rendu/MaquetteInterfaceV2.0.png)
+
+## Scenarii
+### emprunt
+#### Scénario 1 | Emprunt d’un livre sans être client 
+| Action | Réaction |
+| ----------- | ----------- |
+| Antoine se rend à la bibliothèque | Il veut emprunter un livre |
+| Antoine trouve le livre qu’il veut emprunter  | Il se rend au guichet  |
+| Antoine présente le livre qu’il veut emprunter à l’employé (Loïc) qui se trouve au guichet | Loïc lui demande s’il a déjà emprunté un livre auparavant | 
+| Antoine n’a pas emprunté de livre auparavant | Loïc crée un nouvel utilisateur dans l’application | 
+| Loïc effectue l’emprunt du livre pour Antoine | Le livre est maintenant noté comme « emprunté » dans la base de données |
+| Loïc confie le livre emprunté à Antoine | Antoine sort de la bibliothèque avec son livre emprunté | 
