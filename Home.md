@@ -263,3 +263,12 @@ Les méthodes permettent d’ajouter, modifier, supprimer ou lire des données d
 | L’administrateur Vitor se connecte sur l’application | Il veut modifier les informations d’un livre car il a remarqué une erreur dans le système |
 | Vitor recherche le livre en question et modifie les informations dans l’application | Les informations du livre sont modifiées dans la base de données |
 | Vitor n’a plus d’actions à effectuer | Il se déconnecte de l’application |
+
+# Semaine 4
+## Grève
+
+# Semaine 5
+Debut de la programation
+- Interface
+- ORP
+- Classe
