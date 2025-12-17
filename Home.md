@@ -270,5 +270,13 @@ Les méthodes permettent d’ajouter, modifier, supprimer ou lire des données d
 # Semaine 5
 Debut de la programation
 - Interface
-- ORP
-- Classe
+- ORM
+- Classes
+# Semaine 6
+continuation de la programmation
+- Interface
+- ORM
+- Classes
+# Semaine 7
+- Fin de la programmation de l'orm 
+- Début des interactions backend/front
