@@ -280,3 +280,5 @@ continuation de la programmation
 # Semaine 7
 - Fin de la programmation de l'orm 
 - Début des interactions backend/front
+#Semaine 8 
+-ajout de search,
