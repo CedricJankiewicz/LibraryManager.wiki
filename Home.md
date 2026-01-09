@@ -280,5 +280,16 @@ continuation de la programmation
 # Semaine 7
 - Fin de la programmation de l'orm 
 - Début des interactions backend/front
-#Semaine 8 
--ajout de search,
+# Semaine 8 
+## fonctionnalité ajoutée
+- rechercher
+- nouveau client
+- LogIn
+- gestion de livre (créer, modifier, supprimer)
+- Emprunt
+
+## fonctionnalité manquante
+- Rendre un livre
+- étendre l'emprunt
+- droit lié a l'employé
+- donnée des table étrangère
